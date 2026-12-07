@@ -26,10 +26,11 @@ Use 2 terminals for:
 - `frontend/index.html` - change <title>
 - `frontend/src/index.js` - the script entry for the webpack build
 - `frontend/src/containers/App.js` - page entry point for React (rendered by index.js)
-- `frontend/src/styles.css` - global styles, get integrated via webpack
+- `frontend/src/styles.css` - global styles, get integrated by webpack
 - `runner.py` - backend start script, registering the frontend endpoints and starting the Flask app
 
 ### Notes
 
 - `npm run build` will run a proper compressed build of the frontend, ready for deployment (`static/index.js`), where
   `npm run hot-client` creates larger build files, but allows easier debugging and keeps re-freshing as you change code.
+- Flask delivers the `templates/index.html`, which is compiled by webpack from the `frontend/index.html`

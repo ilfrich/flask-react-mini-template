@@ -14,4 +14,4 @@ if __name__ == "__main__":
     # register your application endpoints below
 
     # start flask app
-    app.run(host='0.0.0.0', port=5555, debug=False)
+    app.run(host='0.0.0.0', port=5555, debug=True)  # debug=True prevents caching of templates/index.html
